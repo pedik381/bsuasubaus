@@ -1,0 +1,94 @@
+---- Minecraft Network Protocol Error Report ----
+// Wait, was the last bit one or zero?
+
+Time: 2026-07-04 13:44:53
+Description: Packet handling error
+
+java.lang.IllegalArgumentException: Modifier is already applied on this attribute!
+	at net.minecraft.world.entity.ai.attributes.AttributeInstance.addModifier(AttributeInstance.java:78)
+	at net.minecraft.world.entity.ai.attributes.AttributeInstance.addTransientModifier(AttributeInstance.java:94)
+	at net.minecraft.client.multiplayer.ClientPacketListener.handleUpdateAttributes(ClientPacketListener.java:2305)
+	at net.minecraft.network.protocol.game.ClientboundUpdateAttributesPacket.handle(ClientboundUpdateAttributesPacket.java:55)
+	at net.minecraft.network.protocol.game.ClientboundUpdateAttributesPacket.handle(ClientboundUpdateAttributesPacket.java:1)
+	at net.minecraft.network.protocol.PacketUtils.lambda$0(PacketUtils.java:26)
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:147)
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24)
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:121)
+	at net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:110)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1201)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at net.minecraft.world.entity.ai.attributes.AttributeInstance.addModifier(AttributeInstance.java:78)
+	at net.minecraft.world.entity.ai.attributes.AttributeInstance.addTransientModifier(AttributeInstance.java:94)
+
+-- Incoming Packet --
+Details:
+	Type: clientbound/minecraft:update_attributes
+	Is Terminal: false
+	Is Skippable: false
+Stacktrace:
+	at net.minecraft.network.protocol.PacketUtils.fillCrashReport(PacketUtils.java:55)
+	at net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl.storeDisconnectionReport(ClientCommonPacketListenerImpl.java:117)
+	at net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl.onPacketError(ClientCommonPacketListenerImpl.java:103)
+	at net.minecraft.network.protocol.PacketUtils.lambda$0(PacketUtils.java:32)
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:147)
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24)
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:121)
+	at net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:110)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1201)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Connection --
+Details:
+	Protocol: play
+	Flow: CLIENTBOUND
+	Is Local: true
+	Server type: <none>
+	Server brand: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 224342008 bytes (213 MiB) / 616562688 bytes (588 MiB) up to 4294967296 bytes (4096 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 19962.58
+	Virtual memory used (MiB): 11594.05
+	Swap memory total (MiB): 11941.17
+	Swap memory used (MiB): 1098.92
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 1566.27, total: 121464.98
+	Space in storage for workdir (MiB): available: 572421.69, total: 953868.00
+	JVM Flags: 3 total; -XX:+ShowCodeDetailsInExceptionMessages -Xmx4G -Xmx4G

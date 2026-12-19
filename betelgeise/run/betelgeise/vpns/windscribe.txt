@@ -1,0 +1,2 @@
+CONNECT: "C:\Program Files\Windscribe\windscribe-cli.exe" connect
+DISCONNECT: "C:\Program Files\Windscribe\windscribe-cli.exe" disconnect

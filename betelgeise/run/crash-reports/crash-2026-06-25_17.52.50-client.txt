@@ -1,0 +1,148 @@
+---- Minecraft Crash Report ----
+// I let you down. Sorry :(
+
+Time: 2026-06-25 17:52:50
+Description: Unexpected error
+
+java.lang.Error: Unresolved compilation problem: 
+
+	at betelgeise.hack.module.modules.MFlight.onEnable(MFlight.java:37)
+	at betelgeise.hack.module.Module.toggle(Module.java:42)
+	at betelgeise.hack.module.Manager.onKeyToggle(Manager.java:56)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.google.common.eventbus.Subscriber.invokeSubscriberMethod(Subscriber.java:85)
+	at com.google.common.eventbus.Subscriber$SynchronizedSubscriber.invokeSubscriberMethod(Subscriber.java:142)
+	at com.google.common.eventbus.Subscriber.lambda$dispatchEvent$0(Subscriber.java:71)
+	at com.google.common.util.concurrent.DirectExecutor.execute(DirectExecutor.java:31)
+	at com.google.common.eventbus.Subscriber.dispatchEvent(Subscriber.java:68)
+	at com.google.common.eventbus.Dispatcher$PerThreadQueuedDispatcher.dispatch(Dispatcher.java:111)
+	at com.google.common.eventbus.EventBus.post(EventBus.java:270)
+	at net.minecraft.client.KeyboardHandler.keyPress(KeyboardHandler.java:395)
+	at net.minecraft.client.KeyboardHandler.lambda$8(KeyboardHandler.java:544)
+	at net.minecraft.util.thread.BlockableEventLoop.execute(BlockableEventLoop.java:97)
+	at net.minecraft.client.KeyboardHandler.lambda$6(KeyboardHandler.java:544)
+	at org.lwjgl.glfw.GLFWKeyCallbackI.callback(GLFWKeyCallbackI.java:44)
+	at org.lwjgl.system.JNI.invokeV(Native Method)
+	at org.lwjgl.glfw.GLFW.glfwPollEvents(GLFW.java:3438)
+	at com.mojang.blaze3d.systems.RenderSystem.pollEvents(RenderSystem.java:133)
+	at com.mojang.blaze3d.systems.RenderSystem.flipFrame(RenderSystem.java:142)
+	at com.mojang.blaze3d.platform.Window.updateDisplay(Window.java:298)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1264)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at betelgeise.hack.module.modules.MFlight.onEnable(MFlight.java:37)
+	at betelgeise.hack.module.Module.toggle(Module.java:42)
+	at betelgeise.hack.module.Manager.onKeyToggle(Manager.java:56)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.google.common.eventbus.Subscriber.invokeSubscriberMethod(Subscriber.java:85)
+	at com.google.common.eventbus.Subscriber$SynchronizedSubscriber.invokeSubscriberMethod(Subscriber.java:142)
+	at com.google.common.eventbus.Subscriber.lambda$dispatchEvent$0(Subscriber.java:71)
+	at com.google.common.util.concurrent.DirectExecutor.execute(DirectExecutor.java:31)
+	at com.google.common.eventbus.Subscriber.dispatchEvent(Subscriber.java:68)
+	at com.google.common.eventbus.Dispatcher$PerThreadQueuedDispatcher.dispatch(Dispatcher.java:111)
+	at com.google.common.eventbus.EventBus.post(EventBus.java:270)
+	at net.minecraft.client.KeyboardHandler.keyPress(KeyboardHandler.java:395)
+	at net.minecraft.client.KeyboardHandler.lambda$8(KeyboardHandler.java:544)
+	at net.minecraft.util.thread.BlockableEventLoop.execute(BlockableEventLoop.java:97)
+	at net.minecraft.client.KeyboardHandler.lambda$6(KeyboardHandler.java:544)
+	at org.lwjgl.glfw.GLFWKeyCallbackI.callback(GLFWKeyCallbackI.java:44)
+	at org.lwjgl.system.JNI.invokeV(Native Method)
+	at org.lwjgl.glfw.GLFW.glfwPollEvents(GLFW.java:3438)
+	at com.mojang.blaze3d.systems.RenderSystem.pollEvents(RenderSystem.java:133)
+	at com.mojang.blaze3d.systems.RenderSystem.flipFrame(RenderSystem.java:142)
+
+-- Uptime --
+Details:
+	JVM uptime: 2686.850s
+	Wall uptime: 2658.935s
+	High-res time: 2657.586s
+	Client ticks: 97698 ticks / 4884.900s
+Stacktrace:
+	at net.minecraft.client.Minecraft.fillReport(Minecraft.java:2261)
+	at net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:912)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:871)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Affected level --
+Details:
+	All players: 7 total; [LocalPlayer['pipka'/25076, l='ClientLevel', x=218.51, y=150.00, z=-792.74], RemotePlayer['name2'/24726, l='ClientLevel', x=242.73, y=150.83, z=-799.73], RemotePlayer['Daragon'/23456, l='ClientLevel', x=242.50, y=152.00, z=-792.50], RemotePlayer['GUGUGAGA52671488'/21481, l='ClientLevel', x=242.47, y=152.00, z=-792.77], RemotePlayer['_--Wolf--_'/24924, l='ClientLevel', x=242.18, y=150.15, z=-761.12], RemotePlayer['Traunquilleq'/24911, l='ClientLevel', x=187.99, y=155.00, z=-791.93], RemotePlayer['аоминедаики'/24862, l='ClientLevel', x=186.70, y=157.00, z=-796.70]]
+	Chunk stats: 18225, 169
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (242,152,-793), Section: (at 2,8,7 in 15,9,-50; chunk contains blocks 240,0,-800 to 255,255,-785), Region: (0,-2; contains chunks 0,-64 to 31,-33, blocks 0,0,-1024 to 511,255,-513)
+	Level time: 82380 game time, 4116600000 day time
+	Server brand: ForsCraft (Reaper)
+	Server type: Non-integrated multiplayer server
+	Tracked entity count: 80
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 79084672 bytes (75 MiB) / 448790528 bytes (428 MiB) up to 4294967296 bytes (4096 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 18473.42
+	Virtual memory used (MiB): 11449.80
+	Swap memory total (MiB): 10452.01
+	Swap memory used (MiB): 1712.46
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 2195.91, total: 121464.98
+	Space in storage for workdir (MiB): available: 575435.94, total: 953868.00
+	JVM Flags: 3 total; -XX:+ShowCodeDetailsInExceptionMessages -Xmx4G -Xmx4G
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 2560x1377
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fancy
+	Render Distance: 8/8 chunks
+	Resource Packs: vanilla
+	Current Language: ru_ru
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz

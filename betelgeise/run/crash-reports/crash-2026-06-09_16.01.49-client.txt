@@ -1,0 +1,137 @@
+---- Minecraft Crash Report ----
+// Shall we play a game?
+
+Time: 2026-06-09 16:01:49
+Description: Rendering screen
+
+java.lang.IllegalStateException: BufferBuilder was empty
+	at com.mojang.blaze3d.vertex.BufferBuilder.buildOrThrow(BufferBuilder.java:60)
+	at betelgeise.hack.utils.RenderUtil$Font.drawString(RenderUtil.java:253)
+	at betelgeise.hack.utils.font.api.Font.drawString(Font.java:29)
+	at betelgeise.hack.clickGui.ClickGui$ModuleComponent.render(ClickGui.java:402)
+	at betelgeise.hack.clickGui.ClickGui.render(ClickGui.java:172)
+	at net.minecraft.client.gui.screens.Screen.renderWithTooltip(Screen.java:111)
+	at net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:504)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1223)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:832)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at com.mojang.blaze3d.vertex.BufferBuilder.buildOrThrow(BufferBuilder.java:60)
+	at betelgeise.hack.utils.RenderUtil$Font.drawString(RenderUtil.java:253)
+	at betelgeise.hack.utils.font.api.Font.drawString(Font.java:29)
+	at betelgeise.hack.clickGui.ClickGui$ModuleComponent.render(ClickGui.java:402)
+	at betelgeise.hack.clickGui.ClickGui.render(ClickGui.java:172)
+	at net.minecraft.client.gui.screens.Screen.renderWithTooltip(Screen.java:111)
+
+-- Screen render details --
+Details:
+	Screen name: betelgeise.hack.clickGui.ClickGui
+	Mouse location: Scaled: (466, 323). Absolute: (932.000000, 646.000000)
+	Screen size: Scaled: (1280, 689). Absolute: (2560, 1377). Scale factor of 2.000000
+Stacktrace:
+	at net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:504)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1223)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:832)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Uptime --
+Details:
+	JVM uptime: 210.094s
+	Wall uptime: 153.979s
+	High-res time: 151.624s
+	Client ticks: 1786 ticks / 89.300s
+Stacktrace:
+	at net.minecraft.client.Minecraft.fillReport(Minecraft.java:2220)
+	at net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:896)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:852)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Affected level --
+Details:
+	All players: 1 total; [LocalPlayer['Player518'/54, l='ClientLevel', x=-309.75, y=72.00, z=-284.47]]
+	Chunk stats: 289, 157
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (0,74,0), Section: (at 0,10,0 in 0,4,0; chunk contains blocks 0,-64,0 to 15,319,15), Region: (0,0; contains chunks 0,0 to 31,31, blocks 0,-64,0 to 511,319,511)
+	Level time: 50029 game time, 50029 day time
+	Server brand: vanilla
+	Server type: Integrated singleplayer server
+	Tracked entity count: 75
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 62382512 bytes (59 MiB) / 486539264 bytes (464 MiB) up to 4294967296 bytes (4096 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 15445.41
+	Virtual memory used (MiB): 11847.44
+	Swap memory total (MiB): 7424.00
+	Swap memory used (MiB): 1245.20
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 1627.59, total: 121464.98
+	Space in storage for workdir (MiB): available: 586306.75, total: 953868.00
+	JVM Flags: 3 total; -XX:+ShowCodeDetailsInExceptionMessages -Xmx4G -Xmx4G
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 2560x1377
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated; Server jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Integrated Server (map_client.txt)
+	Graphics mode: fancy
+	Render Distance: 5/5 chunks
+	Resource Packs: vanilla
+	Current Language: ru_ru
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Server Running: true
+	Player Count: 1 / 8; [ServerPlayer['Player518'/54, l='ServerLevel[New World]', x=-309.75, y=72.00, z=-284.47]]
+	Active Data Packs: vanilla
+	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: -3410492171586338454
+	Suppressed Exceptions: ~~NONE~~

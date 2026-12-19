@@ -1,0 +1,6 @@
+JVM:         D:\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.5.v20241023-1957\jre\bin\java.exe
+JVM Args:    
+Run Args:    "--client", "D:\user 2\Contacts\betelgeise\projects\mcp\build\mcp\stripClient\output.jar", "--server", "D:\user 2\Contacts\betelgeise\projects\mcp\build\mcp\stripServer\output.jar", "--ann", "1.21.4", "--output", "D:\user 2\Contacts\betelgeise\projects\mcp\build\mcp\merge\output.jar", "--inject", "false"
+Classpath:   C:\Users\User\.gradle\caches\forge_gradle\maven_downloader\net\minecraftforge\mergetool\1.2.3\mergetool-1.2.3-fatjar.jar
+Working Dir: D:\user 2\Contacts\betelgeise\projects\mcp\build\mcp\merge
+Main Class:  net.minecraftforge.mergetool.ConsoleMerger

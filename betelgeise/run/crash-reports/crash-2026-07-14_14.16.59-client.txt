@@ -1,0 +1,156 @@
+---- Minecraft Crash Report ----
+// Uh... Did I do that?
+
+Time: 2026-07-14 14:16:59
+Description: Ticking entity
+
+java.lang.NullPointerException: Cannot invoke "it.unimi.dsi.fastutil.objects.ObjectArrayList.get(int)" because "this.wrapped" is null
+	at it.unimi.dsi.fastutil.objects.ObjectOpenHashSet$SetIterator.next(ObjectOpenHashSet.java:575)
+	at net.minecraft.world.entity.LivingEntity.refreshDirtyAttributes(LivingEntity.java:1055)
+	at net.minecraft.world.entity.LivingEntity.tick(LivingEntity.java:2548)
+	at net.minecraft.world.entity.player.Player.tick(Player.java:279)
+	at net.minecraft.client.player.AbstractClientPlayer.tick(AbstractClientPlayer.java:61)
+	at net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:212)
+	at net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:282)
+	at net.minecraft.world.level.Level.guardEntityTick(Level.java:529)
+	at net.minecraft.client.multiplayer.ClientLevel.lambda$4(ClientLevel.java:262)
+	at net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+	at net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:260)
+	at net.minecraft.client.Minecraft.tick(Minecraft.java:1753)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1209)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at it.unimi.dsi.fastutil.objects.ObjectOpenHashSet$SetIterator.next(ObjectOpenHashSet.java:575)
+	at net.minecraft.world.entity.LivingEntity.refreshDirtyAttributes(LivingEntity.java:1055)
+	at net.minecraft.world.entity.LivingEntity.tick(LivingEntity.java:2548)
+	at net.minecraft.world.entity.player.Player.tick(Player.java:279)
+	at net.minecraft.client.player.AbstractClientPlayer.tick(AbstractClientPlayer.java:61)
+	at net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:212)
+	at net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:282)
+	at net.minecraft.world.level.Level.guardEntityTick(Level.java:529)
+	at net.minecraft.client.multiplayer.ClientLevel.lambda$4(ClientLevel.java:262)
+	at net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+	at net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:260)
+
+-- Entity being ticked --
+Details:
+	Entity Type: minecraft:player (net.minecraft.client.player.LocalPlayer)
+	Entity ID: 76
+	Entity Name: 3hadrot
+	Entity's Exact location: -1218.15, 70.80, 921.44
+	Entity's Block location: World: (-1219,70,921), Section: (at 13,6,9 in -77,4,57; chunk contains blocks -1232,-64,912 to -1217,319,927), Region: (-3,1; contains chunks -96,32 to -65,63, blocks -1536,-64,512 to -1025,319,1023)
+	Entity's Momentum: 0.19, -0.30, 0.01
+	Entity's Passengers: []
+	Entity's Vehicle: null
+Stacktrace:
+	at net.minecraft.world.level.Level.guardEntityTick(Level.java:529)
+	at net.minecraft.client.multiplayer.ClientLevel.lambda$4(ClientLevel.java:262)
+	at net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+	at net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:260)
+	at net.minecraft.client.Minecraft.tick(Minecraft.java:1753)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1209)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Uptime --
+Details:
+	JVM uptime: 219.166s
+	Wall uptime: 209.787s
+	High-res time: 209.519s
+	Client ticks: 3970 ticks / 198.500s
+Stacktrace:
+	at net.minecraft.client.Minecraft.fillReport(Minecraft.java:2261)
+	at net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:912)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:868)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Affected level --
+Details:
+	All players: 1 total; [LocalPlayer['3hadrot'/76, l='ClientLevel', x=-1218.15, y=70.80, z=921.44]]
+	Chunk stats: 529, 329
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (-496,65,128), Section: (at 0,1,0 in -31,4,8; chunk contains blocks -496,-64,128 to -481,319,143), Region: (-1,0; contains chunks -32,0 to -1,31, blocks -512,-64,0 to -1,319,511)
+	Level time: 342941 game time, 42414 day time
+	Server brand: vanilla
+	Server type: Integrated singleplayer server
+	Tracked entity count: 78
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 168578208 bytes (160 MiB) / 922746880 bytes (880 MiB) up to 4294967296 bytes (4096 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 14933.41
+	Virtual memory used (MiB): 9355.36
+	Swap memory total (MiB): 6912.00
+	Swap memory used (MiB): 668.43
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 3077.69, total: 121464.98
+	Space in storage for workdir (MiB): available: 577775.44, total: 953868.00
+	JVM Flags: 3 total; -XX:+ShowCodeDetailsInExceptionMessages -Xmx4G -Xmx4G
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 2560x1377
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated; Server jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Integrated Server (map_client.txt)
+	Graphics mode: fancy
+	Render Distance: 8/8 chunks
+	Resource Packs: vanilla
+	Current Language: ru_ru
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Server Running: true
+	Player Count: 1 / 8; [ServerPlayer['3hadrot'/76, l='ServerLevel[New World]', x=-1218.36, y=71.02, z=921.43]]
+	Active Data Packs: vanilla
+	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: 5366766183839507049
+	Suppressed Exceptions: ~~NONE~~

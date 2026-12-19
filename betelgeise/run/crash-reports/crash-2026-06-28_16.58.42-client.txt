@@ -1,0 +1,174 @@
+---- Minecraft Crash Report ----
+// Surprise! Haha. Well, this is awkward.
+
+Time: 2026-06-28 16:58:42
+Description: mouseClicked event handler
+
+java.lang.NullPointerException: Cannot read field "connection" because "this.minecraft.player" is null
+	at net.minecraft.client.gui.components.CommandSuggestions.updateCommandInfo(CommandSuggestions.java:230)
+	at net.minecraft.client.gui.screens.ChatScreen.init(ChatScreen.java:57)
+	at net.minecraft.client.gui.screens.Screen.rebuildWidgets(Screen.java:328)
+	at net.minecraft.client.gui.screens.Screen.repositionElements(Screen.java:425)
+	at net.minecraft.client.gui.screens.Screen.init(Screen.java:317)
+	at net.minecraft.client.Minecraft.setScreen(Minecraft.java:1094)
+	at net.minecraft.client.gui.screens.DisconnectedScreen.lambda$3(DisconnectedScreen.java:67)
+	at net.minecraft.client.gui.components.Button.onPress(Button.java:36)
+	at net.minecraft.client.gui.components.AbstractButton.onClick(AbstractButton.java:52)
+	at net.minecraft.client.gui.components.AbstractWidget.mouseClicked(AbstractWidget.java:142)
+	at net.minecraft.client.gui.components.events.ContainerEventHandler.mouseClicked(ContainerEventHandler.java:44)
+	at net.minecraft.client.MouseHandler.onPress(MouseHandler.java:101)
+	at net.minecraft.client.MouseHandler.lambda$5(MouseHandler.java:203)
+	at net.minecraft.util.thread.BlockableEventLoop.execute(BlockableEventLoop.java:97)
+	at net.minecraft.client.MouseHandler.lambda$1(MouseHandler.java:203)
+	at org.lwjgl.glfw.GLFWMouseButtonCallbackI.callback(GLFWMouseButtonCallbackI.java:43)
+	at org.lwjgl.system.JNI.invokeV(Native Method)
+	at org.lwjgl.glfw.GLFW.glfwPollEvents(GLFW.java:3438)
+	at com.mojang.blaze3d.systems.RenderSystem.pollEvents(RenderSystem.java:133)
+	at com.mojang.blaze3d.systems.RenderSystem.flipFrame(RenderSystem.java:142)
+	at com.mojang.blaze3d.platform.Window.updateDisplay(Window.java:298)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1264)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at net.minecraft.client.gui.components.CommandSuggestions.updateCommandInfo(CommandSuggestions.java:230)
+	at net.minecraft.client.gui.screens.ChatScreen.init(ChatScreen.java:57)
+	at net.minecraft.client.gui.screens.Screen.rebuildWidgets(Screen.java:328)
+	at net.minecraft.client.gui.screens.Screen.repositionElements(Screen.java:425)
+	at net.minecraft.client.gui.screens.Screen.init(Screen.java:317)
+	at net.minecraft.client.Minecraft.setScreen(Minecraft.java:1094)
+	at net.minecraft.client.gui.screens.DisconnectedScreen.lambda$3(DisconnectedScreen.java:67)
+	at net.minecraft.client.gui.components.Button.onPress(Button.java:36)
+	at net.minecraft.client.gui.components.AbstractButton.onClick(AbstractButton.java:52)
+	at net.minecraft.client.gui.components.AbstractWidget.mouseClicked(AbstractWidget.java:142)
+	at net.minecraft.client.gui.components.events.ContainerEventHandler.mouseClicked(ContainerEventHandler.java:44)
+	at net.minecraft.client.MouseHandler.onPress(MouseHandler.java:101)
+	at net.minecraft.client.MouseHandler.lambda$5(MouseHandler.java:203)
+	at net.minecraft.util.thread.BlockableEventLoop.execute(BlockableEventLoop.java:97)
+	at net.minecraft.client.MouseHandler.lambda$1(MouseHandler.java:203)
+	at org.lwjgl.glfw.GLFWMouseButtonCallbackI.callback(GLFWMouseButtonCallbackI.java:43)
+	at org.lwjgl.system.JNI.invokeV(Native Method)
+	at org.lwjgl.glfw.GLFW.glfwPollEvents(GLFW.java:3438)
+	at com.mojang.blaze3d.systems.RenderSystem.pollEvents(RenderSystem.java:133)
+	at com.mojang.blaze3d.systems.RenderSystem.flipFrame(RenderSystem.java:142)
+
+-- Affected screen --
+Details:
+	Screen name: net.minecraft.client.gui.screens.DisconnectedScreen
+Stacktrace:
+	at net.minecraft.client.MouseHandler.onPress(MouseHandler.java:101)
+	at net.minecraft.client.MouseHandler.lambda$5(MouseHandler.java:203)
+	at net.minecraft.util.thread.BlockableEventLoop.execute(BlockableEventLoop.java:97)
+	at net.minecraft.client.MouseHandler.lambda$1(MouseHandler.java:203)
+	at org.lwjgl.glfw.GLFWMouseButtonCallbackI.callback(GLFWMouseButtonCallbackI.java:43)
+	at org.lwjgl.system.JNI.invokeV(Native Method)
+	at org.lwjgl.glfw.GLFW.glfwPollEvents(GLFW.java:3438)
+	at com.mojang.blaze3d.systems.RenderSystem.pollEvents(RenderSystem.java:133)
+	at com.mojang.blaze3d.systems.RenderSystem.flipFrame(RenderSystem.java:142)
+	at com.mojang.blaze3d.platform.Window.updateDisplay(Window.java:298)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1264)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Mouse --
+Details:
+	Scaled X: 635.0
+	Scaled Y: 369.76833696441537
+	Button: 0
+Stacktrace:
+	at net.minecraft.client.MouseHandler.onPress(MouseHandler.java:101)
+	at net.minecraft.client.MouseHandler.lambda$5(MouseHandler.java:203)
+	at net.minecraft.util.thread.BlockableEventLoop.execute(BlockableEventLoop.java:97)
+	at net.minecraft.client.MouseHandler.lambda$1(MouseHandler.java:203)
+	at org.lwjgl.glfw.GLFWMouseButtonCallbackI.callback(GLFWMouseButtonCallbackI.java:43)
+	at org.lwjgl.system.JNI.invokeV(Native Method)
+	at org.lwjgl.glfw.GLFW.glfwPollEvents(GLFW.java:3438)
+	at com.mojang.blaze3d.systems.RenderSystem.pollEvents(RenderSystem.java:133)
+	at com.mojang.blaze3d.systems.RenderSystem.flipFrame(RenderSystem.java:142)
+	at com.mojang.blaze3d.platform.Window.updateDisplay(Window.java:298)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1264)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Uptime --
+Details:
+	JVM uptime: 11457.972s
+	Wall uptime: 11392.536s
+	High-res time: 11389.254s
+	Client ticks: 249620 ticks / 12481.000s
+Stacktrace:
+	at net.minecraft.client.Minecraft.fillReport(Minecraft.java:2261)
+	at net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:912)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:868)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 183705968 bytes (175 MiB) / 501219328 bytes (478 MiB) up to 4294967296 bytes (4096 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 18902.54
+	Virtual memory used (MiB): 11133.20
+	Swap memory total (MiB): 10881.13
+	Swap memory used (MiB): 1368.82
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 2784.44, total: 121464.98
+	Space in storage for workdir (MiB): available: 573156.00, total: 953868.00
+	JVM Flags: 3 total; -XX:+ShowCodeDetailsInExceptionMessages -Xmx4G -Xmx4G
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 2560x1377
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fancy
+	Render Distance: 8/8 chunks
+	Resource Packs: vanilla
+	Current Language: ru_ru
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz

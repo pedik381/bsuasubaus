@@ -1,0 +1,69 @@
+---- Minecraft Crash Report ----
+// Don't do that.
+
+Time: 2026-06-09 14:05:14
+Description: Exception in server tick loop
+
+java.lang.NullPointerException: Exception in server tick loop
+	at org.lwjgl.system.JNI.invokeD(Native Method)
+	at org.lwjgl.glfw.GLFW.glfwGetTime(GLFW.java:4811)
+	at com.mojang.blaze3d.platform.GLX.lambda$2(GLX.java:71)
+	at net.minecraft.Util.getNanos(Util.java:141)
+	at net.minecraft.server.MinecraftServer.waitForTasks(MinecraftServer.java:846)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:132)
+	at net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:825)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:833)
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:717)
+	at net.minecraft.server.MinecraftServer.lambda$2(MinecraftServer.java:278)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 182424896 bytes (173 MiB) / 545259520 bytes (520 MiB) up to 4294967296 bytes (4096 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 15445.41
+	Virtual memory used (MiB): 11333.28
+	Swap memory total (MiB): 7424.00
+	Swap memory used (MiB): 1137.89
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 1523.51, total: 121464.98
+	Space in storage for workdir (MiB): available: 586321.50, total: 953868.00
+	JVM Flags: 3 total; -XX:+ShowCodeDetailsInExceptionMessages -Xmx4G -Xmx4G
+	Server Running: true
+	Player Count: 1 / 8; [ServerPlayer['Player13'/70, l='ServerLevel[New World]', x=3.28, y=80.81, z=16.71]]
+	Active Data Packs: vanilla
+	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: -3410492171586338454
+	Suppressed Exceptions: ~~NONE~~
+	Type: Integrated Server (map_client.txt)
+	Is Modded: Very likely; Client jar signature invalidated; Server jar signature invalidated
+	Launched Version: mcp

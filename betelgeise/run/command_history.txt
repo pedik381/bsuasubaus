@@ -1,0 +1,50 @@
+/login 0405
+/reg 0405
+/reg 9495
+/reg 0405
+/lobby
+/reg 0405
+/login 0405
+/reg 0405
+/matrix
+/matrix:matrix
+/login 0405
+/Matrix
+/login 0405
+/lobby
+/Matrix
+/reg 0405
+/login 0405
+/lobby
+/login 0405
+/reg 0405
+/lobby
+/reg 0405
+/login 0405
+/reg 0405
+/lobby
+/reg 0405
+/lobby
+/login 0405
+/reg 0405
+/spawn
+/reg 0405
+/lgoin 0405
+/login 0405
+/kit start
+/reg 0405 0405
+/lobby
+/login 0405
+/lobby
+/reg 0405
+/login 0405
+/lobby
+/lobny
+/lobby
+/login 0405
+/lobbt
+/lobby
+/reg 0405 0405
+/reg 040504 040504
+/login 0405
+/lobby

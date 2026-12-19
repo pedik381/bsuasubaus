@@ -1,0 +1,16 @@
+JVM:         D:\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.5.v20241023-1957\jre\bin\java.exe
+JVM Args:    
+Run Args:    "--task", "MERGE_MAPPING", "--left", "config/joined.tsrg", "--right", "D:\user 2\Contacts\betelgeise\projects\mcp\build\mcp\downloadClientMappings\client_mappings.txt", "--right-names", "right,left", "--classes", "--output", "D:\user 2\Contacts\betelgeise\projects\mcp\build\mcp\mergeMappings\output.jar"
+Classpath:   C:\Users\User\.gradle\caches\forge_gradle\maven_downloader\net\minecraftforge\installertools\1.2.0\installertools-1.2.0-fatjar.jar
+Working Dir: D:\user 2\Contacts\betelgeise\projects\mcp\build\mcp\mergeMappings
+Main Class:  net.minecraftforge.installertools.ConsoleTool
+Task: MERGE_MAPPING
+Left:    config\joined.tsrg
+         null
+Right:   D:\user 2\Contacts\betelgeise\projects\mcp\build\mcp\downloadClientMappings\client_mappings.txt
+         right,left
+Classes: true
+Fields:  false
+Methods: false
+Params:  false
+Output:  D:\user 2\Contacts\betelgeise\projects\mcp\build\mcp\mergeMappings\output.jar

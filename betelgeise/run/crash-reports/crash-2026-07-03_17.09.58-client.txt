@@ -1,0 +1,116 @@
+---- Minecraft Crash Report ----
+// Hi. I'm Minecraft, and I'm a crashaholic.
+
+Time: 2026-07-03 17:09:58
+Description: Unexpected error
+
+java.lang.NoClassDefFoundError: net/minecraft/tags/BiomeTags
+	at net.minecraft.client.renderer.FogRenderer.setupFog(FogRenderer.java:250)
+	at net.minecraft.client.renderer.LevelRenderer.renderLevel(LevelRenderer.java:439)
+	at net.minecraft.client.renderer.GameRenderer.renderLevel(GameRenderer.java:702)
+	at net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:468)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1243)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+Caused by: java.lang.ClassNotFoundException: net.minecraft.tags.BiomeTags
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 8 more
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at net.minecraft.client.renderer.FogRenderer.setupFog(FogRenderer.java:250)
+	at net.minecraft.client.renderer.LevelRenderer.renderLevel(LevelRenderer.java:439)
+	at net.minecraft.client.renderer.GameRenderer.renderLevel(GameRenderer.java:702)
+
+-- Uptime --
+Details:
+	JVM uptime: 2199.927s
+	Wall uptime: 2131.737s
+	High-res time: 2128.643s
+	Client ticks: 48288 ticks / 2414.400s
+Stacktrace:
+	at net.minecraft.client.Minecraft.fillReport(Minecraft.java:2261)
+	at net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:912)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:871)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Affected level --
+Details:
+	All players: 15 total; [LocalPlayer['pipka_24300'/36563, l='ClientLevel', x=796.70, y=44.22, z=-791.34], RemotePlayer['qwexbro'/35699, l='ClientLevel', x=827.84, y=45.00, z=-791.81], RemotePlayer['ggsvin'/35938, l='ClientLevel', x=838.19, y=44.00, z=-793.78], RemotePlayer['_TALKS_2'/34105, l='ClientLevel', x=839.22, y=44.00, z=-793.16], RemotePlayer['slarim'/36816, l='ClientLevel', x=835.94, y=44.00, z=-792.13], RemotePlayer['minecraftpro'/36261, l='ClientLevel', x=820.96, y=45.13, z=-784.04], RemotePlayer['Egorik133344'/33816, l='ClientLevel', x=822.78, y=35.97, z=-793.91], RemotePlayer['Relvar12'/35907, l='ClientLevel', x=813.38, y=53.00, z=-787.28], RemotePlayer['kAm0n41k'/22812, l='ClientLevel', x=811.72, y=50.50, z=-793.19], RemotePlayer['Tehnobladee'/35616, l='ClientLevel', x=811.47, y=50.50, z=-793.31], RemotePlayer['_r00t_kitten_'/26408, l='ClientLevel', x=824.06, y=35.91, z=-791.41], RemotePlayer['Dr1zGoX'/36899, l='ClientLevel', x=828.05, y=44.00, z=-797.75], RemotePlayer['trikplay'/35827, l='ClientLevel', x=843.69, y=44.06, z=-791.16], RemotePlayer['mirilop2021'/36004, l='ClientLevel', x=828.72, y=40.68, z=-820.72], RemotePlayer['LovezinNd'/22278, l='ClientLevel', x=825.86, y=44.00, z=-795.35]]
+	Chunk stats: 18225, 225
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (827,45,-791), Section: (at 11,13,9 in 51,2,-50; chunk contains blocks 816,0,-800 to 831,255,-785), Region: (1,-2; contains chunks 32,-64 to 63,-33, blocks 512,0,-1024 to 1023,255,-513)
+	Level time: 5483662137 game time, 5502843417 day time
+	Server brand: MineLegacy <- Spigot
+	Server type: Non-integrated multiplayer server
+	Tracked entity count: 189
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 151261136 bytes (144 MiB) / 396361728 bytes (378 MiB) up to 4294967296 bytes (4096 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 15947.65
+	Virtual memory used (MiB): 13868.18
+	Swap memory total (MiB): 7926.23
+	Swap memory used (MiB): 2203.23
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 6970.13, total: 121464.98
+	Space in storage for workdir (MiB): available: 576513.25, total: 953868.00
+	JVM Flags: 3 total; -XX:+ShowCodeDetailsInExceptionMessages -Xmx4G -Xmx4G
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 854x480
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fancy
+	Render Distance: 8/8 chunks
+	Resource Packs: vanilla
+	Current Language: ru_ru
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz

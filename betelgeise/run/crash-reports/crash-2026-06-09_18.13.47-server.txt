@@ -1,0 +1,76 @@
+---- Minecraft Crash Report ----
+// You should try our sister game, Minceraft!
+
+Time: 2026-06-09 18:13:47
+Description: Exception in server tick loop
+
+java.lang.NoClassDefFoundError: net/minecraft/CrashReportCategory
+	at net.minecraft.CrashReport.addCategory(CrashReport.java:174)
+	at net.minecraft.CrashReport.addCategory(CrashReport.java:170)
+	at net.minecraft.world.entity.Entity.saveWithoutId(Entity.java:1863)
+	at net.minecraft.client.server.IntegratedPlayerList.save(IntegratedPlayerList.java:29)
+	at net.minecraft.server.players.PlayerList.saveAll(PlayerList.java:624)
+	at net.minecraft.server.MinecraftServer.saveEverything(MinecraftServer.java:580)
+	at net.minecraft.client.server.IntegratedServer.saveEverything(IntegratedServer.java:293)
+	at net.minecraft.server.MinecraftServer.autoSave(MinecraftServer.java:974)
+	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:954)
+	at net.minecraft.client.server.IntegratedServer.tickServer(IntegratedServer.java:106)
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:711)
+	at net.minecraft.server.MinecraftServer.lambda$2(MinecraftServer.java:278)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.ClassNotFoundException: net.minecraft.CrashReportCategory
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 13 more
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 143488352 bytes (136 MiB) / 538968064 bytes (514 MiB) up to 4294967296 bytes (4096 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 15445.41
+	Virtual memory used (MiB): 12997.76
+	Swap memory total (MiB): 7424.00
+	Swap memory used (MiB): 1695.11
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 2156.57, total: 121464.98
+	Space in storage for workdir (MiB): available: 586418.56, total: 953868.00
+	JVM Flags: 3 total; -XX:+ShowCodeDetailsInExceptionMessages -Xmx4G -Xmx4G
+	Server Running: true
+	Player Count: 1 / 8; [ServerPlayer['Player887'/54, l='ServerLevel[New World]', x=-309.30, y=69.00, z=-502.70]]
+	Active Data Packs: vanilla
+	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: -3410492171586338454
+	Suppressed Exceptions: ~~NONE~~
+	Type: Integrated Server (map_client.txt)
+	Is Modded: Very likely; Client jar signature invalidated; Server jar signature invalidated
+	Launched Version: mcp
